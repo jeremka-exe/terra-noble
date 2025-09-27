@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terra Noble - Ресторан высокой кухни</title>
+  <meta name="description" content="Terra Noble - ресторан высокой кухни, предлагающий изысканные блюда, атмосферу уюта и первоклассное обслуживание. Откройте для себя уникальные гастрономические впечатления!">
+  <meta name="keywords" content="ресторан, Terra Noble, высокая кухня, изысканные блюда, гастрономия, уют, обслуживание, ужин, обед, кулинария">
+  <meta name="author" content="Terra Noble">
+  <link rel="canonical" href="https://www.terranoble.com">
+  <meta property="og:title" content="Terra Noble - Ресторан высокой кухни">
+  <meta property="og:description" content="Откройте для себя уникальные гастрономические впечатления в ресторане Terra Noble. Высокая кухня и уютная атмосфера.">
+  <meta property="og:image" content="https://www.terranoble.com/image.jpg">
+  <meta property="og:url" content="https://www.terranoble.com">
+  <meta property="og:type" content="restaurant">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Terra Noble - Ресторан высокой кухни">
+  <meta name="twitter:description" content="Изучите меню и атмосферу ресторана Terra Noble. Изысканные блюда для настоящих гурманов.">
+  <meta name="twitter:image" content="https://www.terranoble.com/image.jpg">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./img/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="shortcut icon" href="./img/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./img/apple-touch-icon.png" />
+  <link rel="manifest" href="./img/site.webmanifest" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-logo">
+      <a href="#home" class="header-logo__link">
+      <img src="./img/logo terra 4.svg" alt="Terra Noble">
+      </a>
+    </div>
+
+    <ul class="header-nav">
+      <li><a href="#home">Главная</a></li>
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#team">Команда</a></li>
+      <li><a href="#map">Контакты</a></li>
+      <li><a href="#menu">Меню</a></li>
+    </ul>
+
+    <button class="header-btn__reserve" id="reserveBtn">RESERVE</button>
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Забронировать столик</h2>
+    <form id="reserveForm">
+      <label for="name">Ваше имя</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Телефон</label>
+      <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+
+      <label for="message">Комментарий</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button type="submit" class="btn-submit">Отправить</button>
+    </form>
+  </div>
+</div>
+
+  </header> 
+
+  <main>
+  <section class="home" id="home">
+    <div class="container">
+      <div class="home-content">
+      <img src="./img/logo terra 4.svg" alt="Terra Noble">
+      <p class="home-subtitle">Terra Noble — место для <strong>избранных мгновений</strong></p>
+    </div>
+    </div>
+  </section>
+
+  <section class="events" id="events">
+    <div class="container">
+    <h2>Ближайшие мероприятия <strong>в Terra Noble</strong></h2>
+    <div class="events-row">
+      <div class="event-item">
+        <img src="./img/events/rifatconcert 1.png" alt="cupsize">
+        <span>Terra Noble: CupSize Ticketon</span>
+      </div>
+      <div class="event-item">
+        <img src="./img/events/rifatconcert 2.png" alt="cupsize">
+        <span>Именинникам -20%</span>
+      </div>
+      <div class="event-item">
+        <img src="./img/events/image 1.png" alt="cupsize">
+        <span>Globe - every Wednesday</span>
+      </div>      
+    </div>
+    </div>
+
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+   <h2 class="about-title">О нас</h2>
+   <p class="about-text">Идея Terra Noble родилась во время путешествия по винодельческим регионам Европы. Владельцы ресторана вдохновились атмосферой старинных замков и традициями семейных ужинов, где каждый ингредиент имел особый смысл.  Вернувшись домой, они решили создать место, где сочетаются утончённая кухня, эстетика благородства и душевное тепло. Так появился ресторан Terra Noble — «Благородная Земля», где каждый гость может прикоснуться к гармонии вкуса и традиций.</p>
+    </div>
+  </section>
+  <section class="team" id="team">
+    <div class="container">
+      <h2 class="title-team">Наши повара</h2>
+      <div class="team-row">
+        <div class="team-member">
+          <img src="./img/team/Лоренцо.png" alt="lorenzo" class="team-number__avatar">
+          <div class="team-number__data">
+            <span class="team-member__name">Лоренцо</span>
+            <span> | Шеф повар</span>
+          </div>
+        </div>
+             <div class="team-member">
+          <img src="./img/team/Иракли.png" alt="Иракли" class="team-number__avatar">
+          <div class="team-number__data">
+            <span class="team-member__name">Иракли</span>
+            <span> | Су Шеф</span>
+          </div>
+        </div>
+             <div class="team-member">
+          <img src="./img/team/Мадияр.png" alt="Мадияр" class="team-number__avatar">
+          <div class="team-number__data">
+            <span class="team-member__name">Мадияр</span>
+            <span> | Повар</span>
+          </div>
+        </div>
+             <div class="team-member">
+          <img src="./img/team/Ванька.png" alt="Ванька" class="team-number__avatar">
+          <div class="team-number__data">
+            <span class="team-member__name">Ванька</span>
+            <span> | Кондитер</span>
+          </div>
+        </div>
+      </div>
+    </div>
+ </section>
+
+ <section class="menu" id="menu">
+  <div class="container">
+  <div class="menu-logo">
+    <img src="./img/logo terra 4.svg" alt="logo">
+  </div>
+    <table class="menu-table">
+        <tr>
+          <th>Блюдо</th>
+          <th>Описание</th>
+          <th>Цена</th>
+        </tr>
+        <tr>
+          <td>Гриль стейк</td>
+          <td>Стейк из мраморной говядины с картофелем айдахо и томатным соусом.</td>
+          <td>9800 ₸</td>
+        </tr>
+        <tr>
+          <td>Палтус с рисом</td>
+          <td>Нежное филе палтуса на пару с жасминовым рисом и лимонным соусом.</td>
+          <td>8200 ₸</td>
+        </tr>
+        <tr>
+          <td>Антрекот</td>
+          <td>Сочный антрекот с овощами-гриль и соусом демиглас.</td>
+          <td>7300 ₸</td>
+        </tr>
+        <tr>
+          <td>Фалафель</td>
+          <td>Хрустящие шарики из нута с овощным салатом и соусом тахини.</td>
+          <td>4500 ₸</td>
+        </tr>
+        <tr>
+          <td>Ростбиф</td>
+          <td>Тонко нарезанный ростбиф с пряными травами и соусом чимичурри.</td>
+          <td>7900 ₸</td>
+        </tr>
+        <tr>
+          <td>Рататуй</td>
+          <td>Традиционные овощи, запечённые с оливковым маслом и прованскими травами.</td>
+          <td>5200 ₸</td>
+        </tr>
+    </table>
+    </div>
+  </div>
+
+ </section>
+
+ <section class="map" id="map">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5813.174809069863!2d76.90881061852419!3d43.23910953015002!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3883692f0279a0c5%3A0x7970edb08b2ffdce!2z0JjQvdC90L7QstCw0YbQuNC-0L3QvdGL0Lkg0KLQtdGF0L3QuNGH0LXRgdC60LjQuSDQutC-0LvQu9C10LTQtg!5e0!3m2!1sru!2skz!4v1758869349354!5m2!1sru!2skz" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+ </section>
+
+ <footer class="footer">
+  <div class="container">
+    <div class="footer-logo">
+      <img src="./img/logo terra 4.svg" alt="logo">
+    </div>
+
+     <div class="footer-social">
+      <a href="https://wa.me/77785665769">
+        <img src="./img/social/wassup.png" alt="WhatsApp">
+      </a>
+      <a href="https://www.instagram.com/jeremka.exe/">
+        <img src="./img/social/insta.png" alt="Instagram">
+      </a>
+      <a href="https://www.facebook.com/">
+        <img src="./img/social/facebook.png" alt="Facebook">
+      </a>
+    </div>
+  </div>
+
+ </footer>
+
+  </main>
+<script src="./js/script.js"></script>
+</body>
+</html>
